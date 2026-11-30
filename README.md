@@ -12,27 +12,19 @@ To create a 3D model from given orthographic projection.
 ## PROCEDURE:
 
 
-![image](https://user-images.githubusercontent.com/113594316/198823371-bacc7928-28aa-45dd-a652-8833f95e3ea9.png)
+1. Start Autodesk Fusion 360 and create a new design file.
+2. Choose the appropriate sketch plane for creating the required drawing.
+3. Draw the given 2D profile using line, circle, arc, and rectangle tools.
+4. Apply the required dimensions and constraints to the sketch.
+5. Use the Modify tools such as Trim, Mirror, and Move to adjust the sketch.
+6. Verify the dimensions using the Inspect tool.
+7. Click on Finish Sketch to complete the 2D drawing.
+8. Apply the Extrude command to generate the required 3D solid model.
+9. Use the necessary editing tools to modify and complete the 3D model.
+10. Save the final model and generate the required drawing view.
 
-
-
-![image](https://user-images.githubusercontent.com/113594316/198823384-c72c4c0f-9650-48db-b7da-697a0f22886b.png)
-
-
-![image](https://user-images.githubusercontent.com/113594316/198823390-0832a221-257e-439f-99b4-1a8beca74b56.png)
-
-
-
-![image](https://user-images.githubusercontent.com/113594316/198823401-1b79c82e-7665-4874-8135-52cbce3bb50d.png)
-
-
-
-![image](https://user-images.githubusercontent.com/113594316/198823408-d3d678f1-2247-41a2-abdd-b9a8918daef8.png)
-
-
-
-
-![image](https://user-images.githubusercontent.com/113594316/198823415-9d0a9454-b197-44bf-b90f-179c75602500.png)
+<img width="837" height="572" alt="image" src="https://github.com/user-attachments/assets/069c754d-4475-41c1-85c1-771bbc0882c1" />
+<img width="1066" height="607" alt="image" src="https://github.com/user-attachments/assets/bce1d0c6-692f-455a-8c52-cfc5c65bb255" />
 
 ## INPUT:
 ![image](https://user-images.githubusercontent.com/113594316/198823540-38a1b79a-1f68-4876-add9-adf59b98b386.png)
